@@ -1,0 +1,9 @@
+# PRACTICE robots.txt
+#
+# TODO 5: Write three lines under this comment block (delete the # symbols on your own lines):
+#   Line 1: say the rules are for all robots        -> User-agent: *
+#   Line 2: allow robots to visit everything        -> Allow: /
+#   Line 3: point to your sitemap with the full web address of sitemap.xml
+#           (Shape: Sitemap: https://YOUR-USERNAME.github.io/sitemap.xml)
+#
+# Safety rule: never write "Disallow: /" on a real site. It blocks the whole website from Google.

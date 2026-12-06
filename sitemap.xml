@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- TODO 6: Replace YOUR-USERNAME with your real GitHub username in the address below.
+       Use today's date in the shape YYYY-MM-DD for lastmod. -->
+  <url>
+    <loc>https://YOUR-USERNAME.github.io/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+
+  <!-- TODO 7 (extra): Later, when you add a second page such as services.html, add another <url> block here for it. -->
+
+</urlset>

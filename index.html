@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jahida – Player 1 Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffef8;--ink:#111;--card:#fff;--pink:#ff3d81;--yel:#ffd400;--sky:#58c7ff;--muted:#555;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121212;--ink:#f5f5f0;--card:#1c1c1c;--muted:#bbb}}
+:root[data-theme="dark"]{--bg:#121212;--ink:#f5f5f0;--card:#1c1c1c;--muted:#bbb}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;font-size:16px;line-height:1.55;background-image:radial-gradient(var(--ink) 1px,transparent 1px);background-size:22px 22px}
+body::before{content:"";position:fixed;inset:0;background:var(--bg);opacity:.93;z-index:-1}
+.px{font-family:"Press Start 2P","Courier New",monospace;line-height:1.5;letter-spacing:0}
+main,header,footer{max-width:760px;margin:0 auto;padding:0 18px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding-top:16px;gap:10px}
+.top a{color:var(--ink);font-size:.6rem;text-decoration:none;border:3px solid var(--ink);padding:8px 10px;background:var(--card);box-shadow:3px 3px 0 var(--ink)}
+.hero{padding:44px 0 36px}
+.tag{display:inline-block;background:var(--yel);color:#111;border:3px solid var(--ink);padding:6px 10px;font-size:.6rem;box-shadow:4px 4px 0 var(--ink)}
+h1{font-size:clamp(2.2rem,14vw,5.6rem);margin:22px 0 14px;text-shadow:5px 5px 0 var(--pink)}
+.sub{font-size:1.15rem;max-width:30em;margin:0 0 24px}
+.cursor{display:inline-block;width:.6em;height:1em;background:var(--ink);vertical-align:-.12em;margin-left:4px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.btn{font-family:"Press Start 2P","Courier New",monospace;font-size:.72rem;display:inline-block;background:var(--pink);color:#111;border:3px solid var(--ink);padding:14px 18px;text-decoration:none;cursor:pointer;box-shadow:5px 5px 0 var(--ink);transition:transform .08s,box-shadow .08s}
+.btn:hover,.btn:focus-visible{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.btn.alt{background:var(--yel)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.hero .btn{animation:pop .5s .2s both steps(5)}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+section{padding:34px 0}
+h2{font-size:clamp(.95rem,4.4vw,1.35rem);margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 20px}
+.card{background:var(--card);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:18px;margin-bottom:22px}
+.lv{display:inline-block;font-size:.58rem;background:var(--ink);color:var(--bg);padding:5px 8px;margin-bottom:10px}
+.card h3{margin:0 0 8px;font-size:1.2rem}
+.card p{margin:0 0 10px}
+.status{display:inline-block;font-size:.55rem;padding:5px 7px;border:2px solid var(--ink);background:var(--sky);color:#111}
+.status.wip{background:var(--yel)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.chips li{border:3px solid var(--ink);background:var(--card);padding:8px 12px;font-weight:700;box-shadow:3px 3px 0 var(--ink);transition:transform .1s}
+.chips li:hover{transform:translateY(-4px) rotate(-1.5deg);background:var(--yel);color:#111}
+.chips li small{font-weight:400;font-size:.75rem}
+label{display:block;font-weight:700;margin:12px 0 4px;font-size:.92rem}
+input{width:100%;font:inherit;padding:11px;border:3px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:0}
+.out{margin-top:18px}
+.res{border:3px dashed var(--ink);padding:12px;margin:0 0 12px;background:var(--bg)}
+.res b{font-size:.62rem;display:block;margin-bottom:6px;color:var(--pink)}
+.cnt{font-size:.8rem;color:var(--muted)}
+.note{font-size:.82rem;color:var(--muted);margin-top:10px}
+.small-btn{font:inherit;font-weight:700;border:3px solid var(--ink);background:var(--yel);color:#111;padding:5px 10px;cursor:pointer;margin-top:6px}
+.err{color:var(--pink);font-weight:700;min-height:1.4em;margin:8px 0 0}
+.tl{list-style:none;padding:0;margin:8px 0 0 8px;border-left:4px solid var(--ink)}.tl li{position:relative;padding:0 0 22px 24px}.tl li::before{content:"";position:absolute;left:-14px;top:4px;width:18px;height:18px;background:var(--pink);border:3px solid var(--ink)}.tl b{display:block;font-size:1.05rem}.tl li:last-child::before{background:var(--yel)}.mini{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 10px;list-style:none}.mini li{border:2px solid var(--ink);padding:4px 9px;font-size:.85rem;font-weight:700}
+footer{padding:30px 18px 50px;font-size:.85rem;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+<a class="px" href="#levels">Levels</a><a class="px" href="#powerups">Power-ups</a><a class="px" href="#journey">Journey</a><a class="px" href="#tool">Play</a><a class="px" href="#about">About</a>
+</header>
+<main>
+<div class="hero">
+<span class="tag px">PLAYER 1 · READY</span>
+<h1 class="px">JAHIDA</h1>
+<p class="sub">Affiliate marketer and aspiring digital marketer. I turn SEO, Pinterest and a little AI automation into practical projects<span class="cursor" aria-hidden="true"></span></p>
+<a class="btn" href="#levels">PRESS START</a>
+</div>
+
+<section id="levels">
+<h2 class="px">Choose your level</h2>
+<p class="lead">My projects, played as levels.</p>
+<div class="card"><span class="lv px">LEVEL 1</span><h3>Amazon affiliate marketing + Pinterest</h3><p>Promoting Amazon affiliate products on Pinterest, with SEO titles, captions and hashtags written for each pin.</p><span class="status px">CLEARED</span></div>
+<div class="card"><span class="lv px">LEVEL 2</span><h3>SEO case study: “Cotton kurti for women online”</h3><p>Keyword and competitor analysis. I compared how Meesho, Cotton Culture, Myntra, Cotton Cottage and Mysanskriti target this keyword.</p><span class="status px">CLEARED</span></div>
+<div class="card"><span class="lv px">LEVEL 3</span><h3>AI automation with n8n</h3><p>Learning n8n to automate affiliate, SEO and content work, starting with Hindi video tutorials.</p><span class="status wip px">IN PROGRESS</span></div>
+</section>
+
+<section id="powerups">
+<h2 class="px">Power-ups</h2>
+<p class="lead">Skills I use, and ones I’m still levelling up.</p>
+<ul class="chips">
+<li>Keyword research</li><li>On-page SEO</li><li>Technical SEO</li><li>Competitor analysis</li><li>Google Search Console</li><li>GA4</li><li>Pinterest SEO</li><li>Affiliate content</li><li>Excel <small>(learning)</small></li><li>Python <small>(beginner)</small></li><li>n8n <small>(learning)</small></li>
+</ul>
+</section>
+
+<section id="case">
+<h2 class="px">Case study</h2>
+<p class="lead">Keyword and competitor analysis.</p>
+<div class="card"><span class="lv px">SEO</span><h3>“Cotton kurti for women online”</h3>
+<p><b>Goal:</b> understand how online fashion sites go after this keyword, so I can learn what a good page for it needs.</p>
+<p><b>Sites I compared:</b></p>
+<ul class="mini"><li>Meesho</li><li>Cotton Culture</li><li>Myntra</li><li>Cotton Cottage</li><li>Mysanskriti</li></ul>
+<p><b>Skills used:</b> keyword research, competitor analysis, on-page SEO review.</p></div>
+</section>
+
+<section id="journey">
+<h2 class="px">My learning journey</h2>
+<p class="lead">One skill at a time, learned by doing.</p>
+<ol class="tl">
+<li><b>SEO basics</b>Keyword research, technical SEO, Google Search Console, GA4 and site audits.</li>
+<li><b>Affiliate marketing</b>Promoting Amazon products on Pinterest with SEO-friendly titles, captions and hashtags.</li>
+<li><b>Python for beginners</b>Practising every day on my phone with Pydroid 3.</li>
+<li><b>Excel on Android</b>Formulas, sorting and charts.</li>
+<li><b>Now: n8n automation</b>Learning to automate marketing work, plus daily English speaking practice.</li>
+</ol>
+</section>
+
+<section id="goals">
+<h2 class="px">Next level</h2>
+<div class="card"><p>I’m aiming for a career in digital marketing (SEO, content and ads), freelance work, and my own business one day.</p><p>My daily routine splits about 6 hours of learning across SEO, Python, English and one more skill.</p></div>
+</section>
+
+<section id="tool">
+<h2 class="px">Bonus game: Pin Maker</h2>
+<p class="lead">A small tool for Pinterest work. Type a product and a keyword, then get pin titles, a description and hashtags.</p>
+<div class="card">
+<label for="p">Product</label><input id="p" placeholder="e.g. cotton kurti" autocomplete="off">
+<label for="k">Main keyword</label><input id="k" placeholder="e.g. cotton kurti for women" autocomplete="off">
+<label for="a">Who it’s for</label><input id="a" placeholder="e.g. college girls" autocomplete="off">
+<p class="err" id="err" role="alert"></p>
+<button class="btn alt" id="go" type="button">GENERATE</button>
+<div class="out" id="out" aria-live="polite"></div>
+<p class="note">Demo mode: this uses smart templates, not a live AI model. Read and edit before you post.</p>
+</div>
+</section>
+
+<section id="about">
+<h2 class="px">About Player 1</h2>
+<div class="card">
+<p>I’m Jahida, from Jharkhand, studying at Manipal University Jaipur. I’m building a career in digital marketing and I want to start my own business one day.</p>
+<p>I learn by doing: SEO, affiliate marketing, Python, Excel and n8n, mostly on my phone. This page is my entry for the Embarko challenge.</p>
+<span class="status px">#DEPLOYWITHEMBARKO</span>
+</div>
+</section>
+<section id="contact">
+<h2 class="px">Join my party</h2>
+<div class="card"><p>Want to talk SEO, affiliate marketing or a small project? Find me on Pinterest and Instagram, and say hi.</p><a class="btn alt" href="https://pin.it/nUDrHXIUI" target="_blank" rel="noopener noreferrer">MY PINTEREST</a> <a class="btn alt" href="https://www.instagram.com/jahidaa__20" target="_blank" rel="noopener noreferrer">MY INSTAGRAM</a> <a class="btn" href="#levels">BACK TO START</a></div>
+</section>
+</main>
+<footer>Made by Jahida. The projects above are learning work; no client results are claimed.</footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function cap(s){return s.replace(/\b\w/g,function(c){return c.toUpperCase()})}
+function copy(t,btn){
+  var done=function(){btn.textContent="Copied!";setTimeout(function(){btn.textContent="Copy"},1500)};
+  function fb(){var x=document.createElement("textarea");x.value=t;document.body.appendChild(x);x.select();try{document.execCommand("copy");done()}catch(e){}document.body.removeChild(x)}
+  try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}
+}
+function block(title,text,extra){
+  var d=document.createElement("div");d.className="res";
+  var b=document.createElement("b");b.className="px";b.textContent=title;
+  var p=document.createElement("div");p.textContent=text;
+  d.appendChild(b);d.appendChild(p);
+  if(extra){var c=document.createElement("div");c.className="cnt";c.textContent=extra;d.appendChild(c)}
+  var btn=document.createElement("button");btn.type="button";btn.className="small-btn";btn.textContent="Copy";
+  btn.addEventListener("click",function(){copy(text,btn)});
+  d.appendChild(btn);return d;
+}
+$("go").addEventListener("click",function(){
+  var p=$("p").value.trim(),k=$("k").value.trim(),a=$("a").value.trim()||"everyday style lovers";
+  var err=$("err"),out=$("out");
+  if(!p||!k){err.textContent="Add a product and a main keyword first.";out.textContent="";return}
+  err.textContent="";out.textContent="Loading…";
+  setTimeout(function(){
+    out.textContent="";
+    var P=cap(p),K=cap(k);
+    var titles=[K+": "+P+" Ideas for "+a,"How to Pick "+P+" | "+K+" Guide","Simple "+K+" Finds for "+a];
+    titles.forEach(function(t,i){out.appendChild(block("TITLE "+(i+1),t,t.length+" characters"))});
+    var d="Looking for "+k+"? These "+p+" ideas are made for "+a+". Save this pin and tap through for details. Affiliate link.";
+    if(d.length>300)d=d.slice(0,297)+"...";
+    out.appendChild(block("DESCRIPTION",d,d.length+" / 300 characters"));
+    var seen={},tags=[];
+    k.toLowerCase().split(/\s+/).concat([k.toLowerCase().replace(/[^a-z0-9]/g,""),"pinterestfinds","affiliate"]).forEach(function(w){
+      w=w.replace(/[^a-z0-9]/g,"");if(w.length>2&&!seen[w]){seen[w]=1;tags.push("#"+w)}});
+    out.appendChild(block("HASHTAGS",tags.join(" ")));
+  },500);
+});
+})();
+</script>
+</body>
+</html>
