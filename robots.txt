@@ -7,4 +7,4 @@ Allow: /
 Disallow: /contact.html
 Disallow: /private/
 
-Sitemap: https://saniyamarketing.github.io/sitemap.xml
+Sitemap: https://saniyamarketing.github.io/sitemap.xml/
