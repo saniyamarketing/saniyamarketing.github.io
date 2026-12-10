@@ -1,6 +1,4 @@
-# PRACTICE robots.txt
-#
-# TODO 5: Write three lines under this comment block (delete the # symbols on your own lines):
+
 
 User-agent: *
 
@@ -10,6 +8,3 @@ Disallow: /contact.html
 Disallow: /private/
 
 Sitemap: https://saniyamarketing.github.io/sitemap.xml
-
-
-# Safety rule: never write "Disallow: /" on a real site. It blocks the whole website from Google.
